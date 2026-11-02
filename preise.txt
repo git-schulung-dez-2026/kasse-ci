@@ -1,0 +1,5 @@
+Tomatensuppe;450
+Pfannkuchen;800
+Kaiserschmarrn;650
+Apfelschorle;300
+Wasser;250

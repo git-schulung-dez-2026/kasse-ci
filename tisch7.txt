@@ -1,0 +1,4 @@
+2;Tomatensuppe
+1;Pfannkuchen
+2;Kaiserschmarrn
+3;Apfelschorle
