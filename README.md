@@ -2,3 +2,8 @@
 
 Übungsrepo für die Bug-Jagd mit git bisect (Tag 2, Block 6).
 Hier wird nichts gepusht: Alles passiert auf eurem Rechner.
+
+Aufurf in Git Bash:
+
+    bash kasse.sh
+    bash kasse.sh tisch12.txt
