@@ -8,6 +8,7 @@ preis() { grep "^$1;" preise.txt | cut -d';' -f2; }
 euro()  { printf '%d,%02d' $(( $1 / 100 )) $(( $1 % 100 )); }
 
 echo "Bistro „Zum fröhlichen Commit“"
+echo "Commitgasse 1 · 12345 Gitstadt"
 echo "Bon: $bestellung"
 echo "---------------------------------------"
 summe=0
