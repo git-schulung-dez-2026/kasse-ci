@@ -10,7 +10,7 @@ euro()  { printf '%d,%02d' $(( $1 / 100 )) $(( $1 % 100 )); }
 echo "Bistro „Zum fröhlichen Commit“"
 echo "Commitgasse 1 · 12345 Gitstadt"
 echo "Bon: $bestellung"
-echo "---------------------------------------"
+echo "============================================="
 summe=0
 while IFS=';' read -r anzahl gericht; do
   gericht="${gericht%$'\r'}"
@@ -20,5 +20,5 @@ while IFS=';' read -r anzahl gericht; do
   summe=$(( summe + betrag ))
   printf '%3d x %-18s %8s EUR\n' "$anzahl" "$gericht" "$(euro "$betrag")"
 done < "$bestellung"
-echo "---------------------------------------"
+echo "============================================="
 printf '%-24s %8s EUR\n' "Summe" "$(euro "$summe")"
