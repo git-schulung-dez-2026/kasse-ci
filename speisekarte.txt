@@ -1,4 +1,4 @@
-Vorspeise: Tomatensuppe 4,50
-Hauptgang: Pfannkuchen 8,00
-Dessert: Kaiserschmarrn 6,50
-Tagessuppe: Kürbissuppe 5,20
+Vorspeise: Tomatensuppe 4,50 (vegetarisch)
+Hauptgang: Pfannkuchen 8,00 (vegetarisch)
+Dessert: Kaiserschmarrn 6,50 (vegetarisch)
+Tagessuppe: Kürbissuppe 5,20 (vegan)
