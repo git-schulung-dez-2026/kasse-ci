@@ -12,9 +12,11 @@ echo "Commitgasse 1 · 12345 Gitstadt"
 echo "Bon: $bestellung"
 echo "============================================="
 summe=0
-while IFS=';' read -r anzahl gericht; do
-  gericht="${gericht%$'\r'}"
-  [ -z "$gericht" ] && continue
+while read -r zeile; do
+  zeile="${zeile%$'\r'}"
+  [ -z "$zeile" ] && continue
+  anzahl="${zeile:0:1}"     # vorne steht die Anzahl
+  gericht="${zeile#*;}"     # hinter dem ; steht das Gericht
   p=$(preis "$gericht")
   betrag=$(( anzahl * p ))
   summe=$(( summe + betrag ))
