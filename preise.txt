@@ -4,3 +4,4 @@ Kaiserschmarrn;650
 Apfelschorle;300
 Wasser;250
 Kuerbissuppe;520
+Gulasch;1290
