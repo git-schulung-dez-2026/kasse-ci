@@ -7,3 +7,5 @@ Aufruf in Git Bash:
 
     bash kasse.sh
     bash kasse.sh tisch12.txt
+
+Kontakt: Mira Brandt, mira@bistro.example
