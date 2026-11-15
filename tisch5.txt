@@ -1,0 +1,3 @@
+2;Gulasch
+2;Wasser
+1;Kaiserschmarrn
