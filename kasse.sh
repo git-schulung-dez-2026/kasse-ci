@@ -27,3 +27,5 @@ while read -r zeile; do
 done < "$bestellung"
 echo "============================================="
 printf '%-24s %8s EUR\n' "Summe" "$(euro "$summe")"
+echo
+echo "Danke für Ihren Besuch"
