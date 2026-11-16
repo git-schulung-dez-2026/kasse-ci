@@ -5,3 +5,5 @@ Tagessuppe: Kürbissuppe 5,20 (vegan)
 Winterhit: Gulasch mit Knödeln 12,90
 
 Allergene: Tomatensuppe (Sellerie), Pfannkuchen und Kaiserschmarrn (Ei, Gluten, Milch)
+Salat: Caesar Salad 11,50
+Dessert: Mousse au Chocolat 5,90

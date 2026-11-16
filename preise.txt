@@ -5,3 +5,5 @@ Apfelschorle;300
 Wasser;250
 Kuerbissuppe;520
 Gulasch;1290
+Caesar Salad;1150
+Mousse;590
