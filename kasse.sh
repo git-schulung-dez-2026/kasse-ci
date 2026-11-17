@@ -23,9 +23,9 @@ while read -r zeile; do
   betrag=$(( anzahl * p ))
   summe=$(( summe + betrag ))
   # eine Zeile auf dem Bon: Anzahl, Gericht, Betrag
-  printf '%3d x %-18s %8s EUR\n' "$anzahl" "$gericht" "$(euro "$betrag")"
+  printf '%3d x %-24s %8s EUR\n' "$anzahl" "$gericht" "$(euro "$betrag")"
 done < "$bestellung"
 echo "============================================="
-printf '%-24s %8s EUR\n' "Summe" "$(euro "$summe")"
+printf '%-30s %8s EUR\n' "Summe" "$(euro "$summe")"
 echo
 echo "Danke für Ihren Besuch"
