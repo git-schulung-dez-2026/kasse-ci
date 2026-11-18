@@ -9,3 +9,11 @@ Aufruf in Git Bash:
     bash kasse.sh tisch12.txt
 
 Kontakt: Mira Brandt, mira@bistro.example
+
+Ordner:
+
+    kasse.sh          die Kasse
+    preise.txt        Preise in Cent
+    tisch*.txt        Bestellungen
+    test_tisch12.sh   Test für Tisch 12
+    rezepte/          Rezepte der Küche
