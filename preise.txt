@@ -1,9 +1,9 @@
-Tomatensuppe;450
-Pfannkuchen;800
-Kaiserschmarrn;650
 Apfelschorle;300
-Wasser;250
-Kuerbissuppe;520
-Gulasch;1290
 Caesar Salad;1150
+Gulasch;1290
+Kaiserschmarrn;560
+Kuerbissuppe;520
 Mousse;590
+Pfannkuchen;800
+Tomatensuppe;450
+Wasser;250
