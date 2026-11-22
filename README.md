@@ -17,3 +17,5 @@ Ordner:
     tisch*.txt        Bestellungen
     test_tisch12.sh   Test für Tisch 12
     rezepte/          Rezepte der Küche
+
+Tipp: Bei Fragen zur Kasse Mira fragen, bei Fragen zur Küche Lena.
