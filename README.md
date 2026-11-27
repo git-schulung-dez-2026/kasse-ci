@@ -19,3 +19,5 @@ Ordner:
     rezepte/          Rezepte der Küche
 
 Tipp: Bei Fragen zur Kasse Mira fragen, bei Fragen zur Küche Lena.
+
+Stand: Ende November 2026
