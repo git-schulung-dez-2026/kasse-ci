@@ -1,0 +1,12 @@
+name: Kassentest
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  tisch12:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Bon von Tisch 12 prüfen
+        run: bash test_tisch12.sh
